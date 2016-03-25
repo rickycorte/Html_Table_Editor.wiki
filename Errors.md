@@ -70,50 +70,50 @@ The app was unable to read a row content.
 Check your input.
 
 ***
-### `E0008`: Cell read
+### `E0008`: Unable To Read Cell
+ND
 
+**Automated fix:** No
+ 
+#### Fix
+ND
 
+***
+### `E0009`: Not 1st Line Layout
+ND
 
-**Automated fix:** 
+**Automated fix:** ND
+ 
+#### Fix
+ND
+***
+### `E0010`: No Output File
+ND
+
+**Automated fix:** No
  
 #### Fix
 
 ***
-### `E0009`: Layout not in the first line
+### `E0011`: Input Is Not Readable
+ND
 
 
-
-**Automated fix:** 
+**Automated fix:** No
  
 #### Fix
-
+ND
 ***
-### `E0010`: No file to read
+### `E0012`: Empty Row
+The app can't find cells in a row.
 
 
-
-**Automated fix:** 
+**Automated fix:** Skipped
  
 #### Fix
+The app belives that you know what you're doing, and only warns you with this error.
 
-***
-### `E0011`: input file
-
-
-
-**Automated fix:** 
- 
-#### Fix
-
-***
-### `E0012`: empty row
-
-
-
-**Automated fix:** 
- 
-#### Fix
-
+No action is taken by the app.
 ***
 ### `E0013`: layout = 0
 
@@ -124,30 +124,30 @@ Check your input.
 #### Fix
 
 ***
-### `E0014`: table formatting
+### `E0014`: Wrong Table Formatting
+ND
 
-
-
-**Automated fix:** 
+**Automated fix:** No
  
 #### Fix
+ND
+***
+### `E0015`: Invalid Command
+The command that you entered does not exist.
+
+**Note:** commands are *case-sensitive*!
+
+**Automated fix:** Yes
+ 
+#### Fix
+Command is skipped. No action requied.
 
 ***
-### `E0015`: 
+### `E0016`: File Write Error
+Can't write on an output file; one of the output file is in use, or the app doesn't have the rights to create files in the current folder.
 
-
-
-**Automated fix:** 
+**Automated fix:** No
  
 #### Fix
-
-***
-### `E0016`: file write error
-
-
-
-**Automated fix:** 
- 
-#### Fix
-
+Close the output files or move the app in a folder where it can write.
 ***
