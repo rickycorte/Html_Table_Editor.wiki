@@ -1,6 +1,6 @@
 # Getting started
 
-Before taking any action with this programm read this wiki that will teach you how to correctly use the app.
+Before taking any action with this program read this wiki that will teach you how to correctly use the app.
 
 **Download and Compile:** page can be found [here](https://github.com/RickyCoDev/Html_Table_Editor/wiki/Download)
 
