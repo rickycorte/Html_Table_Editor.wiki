@@ -2,34 +2,40 @@
 
 This page is not complete, i'll add errors descriptions and more.
 
-* `E0001`:
+### `E0001`: Replace Error 
+This error occurs when the app tries to replace table tags, but can't find the targetted one.
 
-* `E0002`:
+**Automated fix:** NO
+ 
+#### Fix
+In your file there is a missing tag, update the input file and the error should go away.
 
-* `E0003`:
+### `E0002`: Replace First Error. 
 
-* `E0004`:
+### `E0003`: Reduce OpenTAg
 
-* `E0005`:
+### `E0004`: Reduce Closetag
 
-* `E0006`:
+### `E0005`: Wrong table formatting
 
-* `E0007`:
+### `E0006`: Populate rows error
 
-* `E0008`:
+### `E0007`: Populate cells
 
-* `E0009`:
+### `E0008`: Cell read
 
-* `E0010`:
+### `E0009`: Layout not in the first line
 
-* `E0011`:
+### `E0010`: No file to read
 
-* `E0012`:
+### `E0011`: input file
 
-* `E0013`:
+### `E0012`: empty row
 
-* `E0014`:
+### `E0013`: layout = 0
 
-* `E0015`:
+### `E0014`: table formatting
 
-* `E0016`:
+### `E0015`: 
+
+### `E0016`: file write error
