@@ -71,38 +71,39 @@ Check your input.
 
 ***
 ### `E0008`: Unable To Read Cell
-ND
+The app was unable to read a cell due to missing cell tags.
 
 **Automated fix:** No
  
 #### Fix
-ND
+Check your input.
 
 ***
 ### `E0009`: Not 1st Line Layout
-ND
+The layout is not difined in the first line; The app detects that the considere line has no cells.
 
-**Automated fix:** ND
+**Automated fix:** Yes
  
 #### Fix
-ND
+The first, not empty, line will be considered your layout.
 ***
 ### `E0010`: No Output File
-ND
+The app was unable to create the requested output file. The output file is already opened in another app and can't be used or this app is trying to write on a "protected" folder witouth the write rights.
 
 **Automated fix:** No
- 
+
 #### Fix
+Clore the other apps that are using the output file. Grant the rights to this app to write in the folder that you chosed.
 
 ***
 ### `E0011`: Input Is Not Readable
-ND
+The input file is missing, currupted, has a unreadable format of is just in use into another app.
 
 
 **Automated fix:** No
  
 #### Fix
-ND
+Make sure the file has the proper extension, and also check your input path before proceding. If the file is open in another app close it.
 ***
 ### `E0012`: Empty Row
 The app can't find cells in a row.
@@ -115,22 +116,15 @@ The app belives that you know what you're doing, and only warns you with this er
 
 No action is taken by the app.
 ***
-### `E0013`: layout = 0
-
-
-
-**Automated fix:** 
- 
-#### Fix
-
+There is no error E0013
 ***
-### `E0014`: Wrong Table Formatting
-ND
+### `E0014`: Wrong Row Formatting
+This is a generic error that appear when the app can't read a row.
 
 **Automated fix:** No
  
 #### Fix
-ND
+Check yout input
 ***
 ### `E0015`: Invalid Command
 The command that you entered does not exist.
