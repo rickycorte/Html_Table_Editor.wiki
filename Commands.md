@@ -1,5 +1,12 @@
 #Available Commands
 
+### Before reading
+This page will list you all the commands with a simple scheme:
+
+- `example <string> <int> (<string>)`: // This is the full comand sintax, this lists all the parameters; <type> is a required parameter of the specified type; (<type>) is an optional parameter.
+   - `bazinga <int>[a number]`: a command description // this is a kind of first parameter. This means that you have to use the command `example bazinga <int>` to run it. The notation into the `[]` specifies what is that parameter.
+   - `sheldon <int>[a number] (<string>)[a string]`: another command description 
+
 **Note:** commands are *case-sensitive*! Don't forget this!
 
 - `test`: writes a green test message.
