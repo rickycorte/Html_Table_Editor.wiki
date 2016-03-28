@@ -32,4 +32,4 @@ This page will list you all the commands with a simple scheme:
 - `WriteRaw`: create a file named: "cleandata.txt" and writes the current raw data. **Note:** If the file is not empty, *the content will be replaced*; If you edit the table with other commands *the raw data will be changed accordingly to your "requests"*, keep this in mind if you don't want unespected outputs!
 
 #### Quit
-- `quit`: clore the app. *This will not output anything!*
+- `quit`: close the app. *This will not output anything!*
