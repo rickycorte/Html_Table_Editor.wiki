@@ -18,6 +18,9 @@ This page will list you all the commands with a simple scheme:
 #### Test
 - `test`: writes a green test message.
 
+#### Tprops
+- `Tprops`: display table properties suh as columns/row numbers.
+
 #### Add
 - `add <string> (<unsigned>) (<unsigned>)`:
   - `row (<unsigned>)`: add a row in the table (contains cells)
