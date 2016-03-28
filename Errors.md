@@ -153,3 +153,11 @@ The command needs more parameters to run.
 #### Fix
 Check the command wiki to see the required parameters.
 ***
+### `E0018`
+Wrong parametes, the app was unable to find a handler for your request.
+
+**Automated fix:** Skipped
+
+#### Fix
+Check the command wiki to see the correct parameters.
+***
