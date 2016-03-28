@@ -145,3 +145,11 @@ Can't write on an output file; one of the output file is in use, or the app does
 #### Fix
 Close the output files or move the app in a folder where it can write.
 ***
+### `E0017`
+The command needs more parameters to run.
+
+**Automated fix:** Skipped
+
+#### Fix
+Check the command wiki to see the required parameters.
+***
