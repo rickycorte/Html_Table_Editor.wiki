@@ -145,7 +145,7 @@ Can't write on an output file; one of the output file is in use, or the app does
 #### Fix
 Close the output files or move the app in a folder where it can write.
 ***
-### `E0017`
+### `E0017`: Too much parameters
 The command needs more parameters to run.
 
 **Automated fix:** Skipped
@@ -153,7 +153,7 @@ The command needs more parameters to run.
 #### Fix
 Check the command wiki to see the required parameters.
 ***
-### `E0018`
+### `E0018`: Wrong sub-command
 Wrong parametes, the app was unable to find a handler for your request.
 
 **Automated fix:** Skipped
@@ -162,8 +162,8 @@ Wrong parametes, the app was unable to find a handler for your request.
 Check the command wiki to see the correct parameters.
 
 ***
-### `E0019`
-You can't remove all the table.
+### `E0019`: Clear table
+You can't remove all the table, you must keep at least 1 row with 1 cell.
 
 **Automated fix:** Skipped
 
