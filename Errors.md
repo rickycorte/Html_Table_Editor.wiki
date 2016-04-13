@@ -163,7 +163,7 @@ Check the command wiki to see the correct parameters.
 
 ***
 ### `E0019`
-You have deleted the whole table, so what do you want to remove?
+You can't remove all the table.
 
 **Automated fix:** Skipped
 
