@@ -3,12 +3,12 @@
 ### Before Reading
 This page will list you all the commands with a simple scheme:
 
-- `example <string> <int> (<string>)`: // This is the full comand sintax, this lists all the parameters; <type> is a required parameter of the specified type; (<type>) is an optional parameter.
-   - `bazinga <int>`: a command description // this is a kind of first parameter. This means that you have to use the command `example bazinga <int>` to run it. The notation into the `[]` specifies what is that parameter.
-       - `<int>`: parameter use // The function of the parameter
-   - `sheldon <int> (<string>)`: another command description 
-      - `<int>`: parameter use
-      - `(<string>)` another parameter
+- `example <string> <int> (<string>)`: The is the generic command containing all the possible parameter
+   - `bazinga <int>`: a specific sub-command
+       - `<int>`: the kind of a required parameter
+   - `sheldon <int> (<string>)`: another sub-command 
+      - `<int>`: the kind of the required parameter
+      - `(<string>)`: the kind of an optional parameter
 
 **Note:** the wiki is written step-by-step during development so some commands will not be available immediately because before pushing updates I test the to see if they work fine.
 
