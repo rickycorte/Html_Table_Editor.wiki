@@ -160,4 +160,13 @@ Wrong parametes, the app was unable to find a handler for your request.
 
 #### Fix
 Check the command wiki to see the correct parameters.
+
+***
+### `E0019`
+You have deleted the whole table, so what do you want to remove?
+
+**Automated fix:** Skipped
+
+#### Fix
+None
 ***
