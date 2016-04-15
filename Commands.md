@@ -47,6 +47,19 @@ This page will list you all the commands with a simple scheme:
 
 ***
 
+#### Set
+- `set <string> (<unsigned>) <string>`:
+  - `set row <unsigned> <string>`: set the content of all the cells in the specified row.
+    - `<unsigned>`: number of the row to edit.
+    - `<string>`: the new cells content.
+  - `set col <unsigned> <string>`: set the content of all the cells in the specified column.
+    - `<unsigned>`: number of the column to edit.
+    - `<string>`: the new cells content.
+  - `set all <string>`: set the content of all the cells in all the table.
+    - `<string>`: the new cells content.
+
+***
+
 #### WriteRaw
 - `WriteRaw`: create a file named: "cleandata.txt" and writes the current raw data. **Note:** If the file is not empty, *the content will be replaced*; If you edit the table with other commands *the raw data will be changed accordingly to your "requests"*, keep this in mind if you don't want unespected outputs!
 
