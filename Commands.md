@@ -12,6 +12,8 @@ This page will list you all the commands with a simple scheme:
 
 **Note:** the wiki is written step-by-step during development so some commands will not be available immediately because before pushing updates I test the to see if they work fine.
 
+***
+
 ### Commands Reference
 **Note:** commands are *case-sensitive*! Don't forget this!
 
