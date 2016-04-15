@@ -170,3 +170,11 @@ You can't remove all the table, you must keep at least 1 row with 1 cell.
 #### Fix
 None
 ***
+### `E0010`: Out Of Table
+The specified position is not in the table
+
+**Automated fix:** Command aborted
+
+#### Fix
+Check your parameters and retry.
+***
