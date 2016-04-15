@@ -18,8 +18,12 @@ This page will list you all the commands with a simple scheme:
 #### Test
 - `test`: writes a green test message.
 
+***
+
 #### Tprops
 - `Tprops`: display table properties such as columns/row numbers.
+
+***
 
 #### Add
 - `add <string> (<unsigned>) (<unsigned>)`:
@@ -30,6 +34,8 @@ This page will list you all the commands with a simple scheme:
   - `col (<unsigned>)`: add a empty column to the table.
      - `(<unsigned>)`: the position of the new column. If not set it will be added at the end of the table.
 
+***
+
 #### Remove
 - `rm <string> (<unsigned>)`:
   - `rm row (<unsigned>)`: remove a row from the table.
@@ -37,11 +43,17 @@ This page will list you all the commands with a simple scheme:
   - `rm col (<unsigned>)`: remove a column from the table.
      - `(<unsigned>)`: number of the column to be removed. If not set remove the last one. 
 
+***
+
 #### WriteRaw
 - `WriteRaw`: create a file named: "cleandata.txt" and writes the current raw data. **Note:** If the file is not empty, *the content will be replaced*; If you edit the table with other commands *the raw data will be changed accordingly to your "requests"*, keep this in mind if you don't want unespected outputs!
 
+***
+
 #### Output
  - `output`: create a file called "output.html" and write the new table with html5 tags. **Note:** If the file is not empty, *the content will be replaced*; If you edit the table with other commands *the output will be changed accordingly to your "requests"*, keep this in mind if you don't want unespected outputs!
+
+***
 
 #### Quit
 - `quit`: close the app. *This will not output anything!*
