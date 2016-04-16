@@ -48,7 +48,7 @@ This page will list you all the commands with a simple scheme:
 ***
 
 #### Set/Edit
-- `set/edit <string> (<unsigned>) <string>`:
+- `set/edit <string> (<unsigned>) (<unsigned>) <string>`:
   - `set/edit row <unsigned> <string>`: set/edit the content of all the cells in the specified row.
     - `<unsigned>`: number of the row to edit.
     - `<string>`: the new cells content.
@@ -56,6 +56,10 @@ This page will list you all the commands with a simple scheme:
     - `<unsigned>`: number of the column to edit.
     - `<string>`: the new cells content.
   - `set/edit all <string>`: set/edit the content of all the cells in all the table.
+    - `<string>`: the new cells content.
+  - `set/edit cell <unsigned> <unsigned> <string>`: set/edit the content of a cell
+    - `<unsigned>`: number of the row.
+    - `<unsigned>`: number of the column.
     - `<string>`: the new cells content.
 
 **Notes:**
