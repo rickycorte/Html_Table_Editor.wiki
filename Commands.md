@@ -10,7 +10,7 @@ This page will list you all the commands with a simple scheme:
       - `<int>`: the kind of the required parameter
       - `(<string>)`: the kind of an optional parameter
 
-**Note:** the wiki is written step-by-step during development so some commands will not be available immediately because before pushing updates I test the to see if they work fine.
+**Note:** the wiki is written step-by-step during development so some commands will not be available immediately because before pushing updates I test them to see if they work fine.
 
 ***
 
