@@ -47,16 +47,20 @@ This page will list you all the commands with a simple scheme:
 
 ***
 
-#### Set
-- `set <string> (<unsigned>) <string>`:
-  - `set row <unsigned> <string>`: set the content of all the cells in the specified row.
+#### Set/Edit
+- `set/edit <string> (<unsigned>) <string>`:
+  - `set/edit row <unsigned> <string>`: set/edit the content of all the cells in the specified row.
     - `<unsigned>`: number of the row to edit.
     - `<string>`: the new cells content.
-  - `set col <unsigned> <string>`: set the content of all the cells in the specified column.
+  - `set/edit col <unsigned> <string>`: set/edit the content of all the cells in the specified column.
     - `<unsigned>`: number of the column to edit.
     - `<string>`: the new cells content.
-  - `set all <string>`: set the content of all the cells in all the table.
+  - `set/edit all <string>`: set/edit the content of all the cells in all the table.
     - `<string>`: the new cells content.
+
+**Notes:**
+- Set and Edit are aliases, they have the same function.
+- Use `@c@` in the new content of the row/cell to include the old cell content in the new one. For example if we want to make a bold row without changing its content we can use `edit row <rowNumber> <b>@c@</b>`.
 
 ***
 
