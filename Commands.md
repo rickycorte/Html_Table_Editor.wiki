@@ -20,21 +20,35 @@ This page will list you all the commands with a simple scheme:
 #### Test
 - `test`: writes a green test message.
 
+#####Example commands:
+- `test`: print a message
+
 ***
 
 #### Tprops
 - `Tprops`: display table properties such as columns/row numbers.
 
+#####Example commands:
+- `Tprops`: print current table properties
+
 ***
 
 #### Add
-- `add <string> (<unsigned>) (<unsigned>)`:
+- `add <string> (<unsigned>)`:
   - `row (<unsigned>)`: add a row in the table (contains cells).
     - `(<unsigned>)`: the position of the new row. If not set it will be added at the end of the table.
   - `erow (<unsigned>) `: add a row in the table (**not** contains cells).
     - `(<unsigned>)`: the position of the new row. If not set it will be added at the end of the table.
   - `col (<unsigned>)`: add a empty column to the table.
      - `(<unsigned>)`: the position of the new column. If not set it will be added at the end of the table.
+
+##### Notes:
+- The unsigned parameter *can not* be greater than the table size!
+
+#####Example commands:
+- `add row 5`: insert an empty row (empry cells) at line 5
+- `add erow`: add a null row (no cells) at the end of the table
+- `add col 256`: insert a column at position 256
 
 ***
 
@@ -44,6 +58,13 @@ This page will list you all the commands with a simple scheme:
      - `(<unsigned>)`: number of the row to be removed. If not set remove the last one. 
   - `rm col (<unsigned>)`: remove a column from the table.
      - `(<unsigned>)`: number of the column to be removed. If not set remove the last one. 
+
+##### Notes:
+- The unsigned parameter *can not* be greater than the table size!
+
+#####Example commands:
+- `rm row 5`: delete row 5
+- `rm col`: delete last column of the table
 
 ***
 
@@ -62,21 +83,63 @@ This page will list you all the commands with a simple scheme:
     - `<unsigned>`: number of the column.
     - `<string>`: the new cells content.
 
-**Notes:**
+##### Notes:
+- Unsigned parameters *can not* be greater than the table size!
 - Set and Edit are aliases, they have the same functions.
-- Use `@c@` in the new content of the row/cell to include the old cell content in the new one. For example if we want to make a bold row without changing its content we can use `edit row <rowNumber> <b>@c@</b>`.
+- Use `@c@` in the new content of the row/cell to include the old cell content in the new one. 
+
+#####Example commands:
+- `set row 1 ciao`: set the content of the first line to "ciao".
+- `edit col 24 bazinga`: sets the content of the 24th column to "bazinga".
+- `edit cell 4 5 cucu`: sets the content of the cell (4,5) to "cucu".
+- `set all <i>@c@</i>`: adds italic tags around all cell contents.
+- `edit row 5 <b>@c@</b>`: add bold tags (around the cell content) to every cell in row 5. 
+
+***
+
+#### Join
+- `join <string> <unsigned> <unsigned> <string>`:
+  - `join rows <unsigned> <unsigned> <string>`: join the content of two rows and then remove the second one.
+    - `<unsigned>`: fisrt selected row. The new content will be put in this row.
+    - `<unsigned>`: second selected row. After the join, this row will be deleted.
+    - `<string>`: the patter for the new row content.
+  - `join cols <unsigned> <unsigned> <string>`: join the content of two columns and then remove the second one.
+    - `<unsigned>`: fisrt selected column. The new content will be put in this column.
+    - `<unsigned>`: second selected column. After the join, this column will be deleted.
+    - `<string>`: the patter for the new column content.
+
+
+**Notes:**
+- Unsigned parameters *can not* be greater than the table size!
+- In the pattern string you can use `@1@` and `@2@` to refer to the rows/columns contents. `@1@` refer to the content of the first specified item and `@2@` to the second one. 
+
+
+#####Example commands:
+We have two rows (1,5) containing names and we want to create this effect `<2st row content> is better than <1nd row content>`. 
+
+- `join rows 5 1 @1@ is better than @2@`
+- `join rows 1 5 @2@ is better than @1@`
 
 ***
 
 #### WriteRaw
 - `WriteRaw`: create a file named: "cleandata.txt" and writes the current raw data. **Note:** If the file is not empty, *the content will be replaced*; If you edit the table with other commands *the raw data will be changed accordingly to your "requests"*, keep this in mind if you don't want unespected outputs!
 
+#####Example commands:
+- `WriteRaw`: write the current table raw data.
+
 ***
 
 #### Output
  - `output`: create a file called "output.html" and write the new table with html5 tags. **Note:** If the file is not empty, *the content will be replaced*; If you edit the table with other commands *the output will be changed accordingly to your "requests"*, keep this in mind if you don't want unespected outputs!
 
+#####Example commands:
+- `output`: write the new html table.
+
 ***
 
 #### Quit
 - `quit`: close the app. *This will not output anything!*
+
+#####Example commands:
+- `quit`: close the app.
