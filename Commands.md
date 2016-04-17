@@ -3,12 +3,12 @@
 ### Before Reading
 This page will list you all the commands with a simple scheme:
 
-- `example <string> <int> (<string>)`: The is the generic command containing all the possible parameter
-   - `bazinga <int>`: a specific sub-command
-       - `<int>`: the kind of a required parameter
-   - `sheldon <int> (<string>)`: another sub-command 
-      - `<int>`: the kind of the required parameter
-      - `(<string>)`: the kind of an optional parameter
+- `example <string> <int> (<string>)`: The is the generic command containing all the possible parameter.
+   - `bazinga <int>`: a specific sub-command.
+       - `<int>`: the kind of a required parameter.
+   - `sheldon <int> (<string>)`: another sub-command .
+      - `<int>`: the kind of the required parameter.
+      - `(<string>)`: the kind of an optional parameter.
 
 **Note:** the wiki is written step-by-step during development so some commands will not be available immediately because before pushing updates I test them to see if they work fine.
 
@@ -21,7 +21,7 @@ This page will list you all the commands with a simple scheme:
 - `test`: writes a green test message.
 
 #####Example commands:
-- `test`: print a message
+- `test`: print a message.
 
 ***
 
@@ -29,7 +29,7 @@ This page will list you all the commands with a simple scheme:
 - `Tprops`: display table properties such as columns/row numbers.
 
 #####Example commands:
-- `Tprops`: print current table properties
+- `Tprops`: print current table properties.
 
 ***
 
@@ -46,9 +46,9 @@ This page will list you all the commands with a simple scheme:
 - The unsigned parameter *can not* be greater than the table size!
 
 #####Example commands:
-- `add row 5`: insert an empty row (empry cells) at line 5
-- `add erow`: add a null row (no cells) at the end of the table
-- `add col 256`: insert a column at position 256
+- `add row 5`: insert an empty row (empry cells) at line 5.
+- `add erow`: add a null row (no cells) at the end of the table.
+- `add col 256`: insert a column at position 256.
 
 ***
 
@@ -63,8 +63,8 @@ This page will list you all the commands with a simple scheme:
 - The unsigned parameter *can not* be greater than the table size!
 
 #####Example commands:
-- `rm row 5`: delete row 5
-- `rm col`: delete last column of the table
+- `rm row 5`: delete row 5.
+- `rm col`: delete last column of the table.
 
 ***
 
@@ -115,7 +115,7 @@ This page will list you all the commands with a simple scheme:
 
 
 #####Example commands:
-We have two rows (1,5) containing names and we want to create this effect `<2st row content> is better than <1nd row content>`. 
+We have two rows (1,5) containing names and we want to create this effect `<2nd row content> is better than <1st row content>`. 
 
 - `join rows 5 1 @1@ is better than @2@`
 - `join rows 1 5 @2@ is better than @1@`
