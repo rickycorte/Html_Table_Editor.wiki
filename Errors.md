@@ -178,3 +178,11 @@ The specified position is not in the table
 #### Fix
 Check your parameters and retry.
 ***
+### `E0021`: Join myself
+The two elements to join are the same, 
+
+**Automated fix:** Command aborted
+
+#### Fix
+Supply two different element positions.
+***
