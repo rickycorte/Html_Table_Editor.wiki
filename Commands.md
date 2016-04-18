@@ -33,6 +33,15 @@ This page will list you all the commands with a simple scheme:
 
 ***
 
+
+#### AutoOutput
+- `autoput`: after every command the app runs "output" and "WriteRaw" commands.
+
+#####Example commands:
+- `autoput`: toggle the AutoOutput functionality.
+
+***
+
 #### Add
 - `add <string> (<unsigned>)`:
   - `row (<unsigned>)`: add a row in the table (contains cells).
