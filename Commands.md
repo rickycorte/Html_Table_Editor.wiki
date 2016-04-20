@@ -133,21 +133,21 @@ We have two rows (1,5) containing names and we want to create this effect `<2nd 
 
 #### Style
 - `style <string> (<unsigned>) <string>`:
-  - `style row <unsigned> <string>`:
-    - `<unsigned>`:
-    - `<string>`:
-  - `style col <unsigned> <string>`:
-    - `<unsigned>`:
-    - `<string>`:
-  - `style cells <unsigned> <string>`:
-    - `<unsigned>`:
-    - `<string>`:
-  - `style table <string>`:
-    - `<string>`:
-  - `style allrows <string>`:
-    - `<string>`:
-  - `style allcells <string>`:
-    - `<string>`:
+  - `style row <unsigned> <string>`: set the `<tr>`(row) tag style.
+    - `<unsigned>`: the targeted row position.
+    - `<string>`: the new style.
+  - `style col <unsigned> <string>`: set the `<th>/<td>` tag style of the selected column (every cell).
+    - `<unsigned>`: the targeted column position.
+    - `<string>`: the new style.
+  - `style cells <unsigned> <string>`: set the `<th>/<td>` tag style of the selected row (every cell).
+    - `<unsigned>`: the targeted row position.
+    - `<string>`: the new style.
+  - `style table <string>`: set the `<table>`(table) tag style.
+    - `<string>`: the new style.
+  - `style allrows <string>`: set the `<tr>` (row) tag style of every row.
+    - `<string>`: the new style.
+  - `style allcells <string>`: set the `<th>/<td>` tag style of all the cells in the table.
+    - `<string>`: the new style.
 
 ##### Notes:
 - No control is performed on new style string (so everything can be a style!).
