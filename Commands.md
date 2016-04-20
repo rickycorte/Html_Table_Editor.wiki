@@ -131,6 +131,33 @@ We have two rows (1,5) containing names and we want to create this effect `<2nd 
 
 ***
 
+#### Style
+- `style <string> (<unsigned>) <string>`:
+  - `style row <unsigned> <string>`:
+    - `<unsigned>`:
+    - `<string>`:
+  - `style col <unsigned> <string>`:
+    - `<unsigned>`:
+    - `<string>`:
+  - `style cells <unsigned> <string>`:
+    - `<unsigned>`:
+    - `<string>`:
+  - `style table <string>`:
+    - `<string>`:
+  - `style allrows <string>`:
+    - `<string>`:
+  - `style allcells <string>`:
+    - `<string>`:
+
+##### Notes:
+- No control is performed on new style string (so everything can be a style!).
+- This application **does not** generate css files. If you specify your own classes as styles they will not be shown in the output file because your css file is not linked into it!
+
+#####Example commands:
+- ND
+
+***
+
 #### LineUp
 - `lineup`: fill all empty cells and remove elements that exceed from layout column counter.
 
